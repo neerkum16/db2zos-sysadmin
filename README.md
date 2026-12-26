@@ -20,7 +20,7 @@ Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
 | 03 | [Installation and Migration Overview](articles/M03-install-overview.md) | Draft, labs untested |
 | 04 | [Migration and Modification](articles/M04-migration-modification.md) | Draft, labs untested |
 | 05 | [Connecting to Db2](articles/M05-connecting.md) | Draft, labs untested |
-| 06 | Security Administration | Not started |
+| 06 | [Security Administration](articles/M06-security.md) | Draft, labs untested |
 | 07 | Logging | Not started |
 | 08 | Data Recovery | Not started |
 | 09 | System Recovery | Not started |
