@@ -10,14 +10,13 @@ Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
 |---|---|
 | `articles/` | One Markdown file per module, with references |
 | `labs/` | One folder per module: lab guide, JCL, REXX, SQL, assembler |
-| `PROGRESS.md` | Build status |
 
 ## Modules
 
 | # | Module | Status |
 |---|---|---|
 | 01 | [System Architecture](articles/M01-system-architecture.md) | Draft, labs untested |
-| 02 | Installation and Migration Planning | Not started |
+| 02 | [Installation and Migration Planning](articles/M02-install-planning.md) | Draft, labs untested |
 | 03 | Installation and Migration Overview | Not started |
 | 04 | Migration and Modification | Not started |
 | 05 | Connecting to Db2 | Not started |
