@@ -1,0 +1,55 @@
+# Db2 for z/OS Systems Administration
+
+Course material with articles and labs for systems programmers and Db2 system administrators.
+
+Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
+
+## Layout
+
+| Path | Content |
+|---|---|
+| `articles/` | One Markdown file per module, with references |
+| `labs/` | One folder per module: lab guide, JCL, REXX, SQL, assembler |
+| `PROGRESS.md` | Build status |
+
+## Modules
+
+| # | Module | Status |
+|---|---|---|
+| 01 | [System Architecture](articles/M01-system-architecture.md) | Draft, labs untested |
+| 02 | Installation and Migration Planning | Not started |
+| 03 | Installation and Migration Overview | Not started |
+| 04 | Migration and Modification | Not started |
+| 05 | Connecting to Db2 | Not started |
+| 06 | Security Administration | Not started |
+| 07 | Logging | Not started |
+| 08 | Data Recovery | Not started |
+| 09 | System Recovery | Not started |
+| 10 | Monitoring and Control | Not started |
+| 11 | Problem Determination | Not started |
+| 12 | Performance Overview | Not started |
+
+## Prerequisites
+
+Basic z/OS, TSO/ISPF, JCL and SQL. Access to a non-production Db2 subsystem.
+
+## Running the labs
+
+1. Upload each file to a PDS with LRECL 80. The member name is the file name without its extension. Use separate libraries for JCL, REXX, SQL and assembler.
+2. Replace the placeholders:
+
+| Placeholder | Meaning |
+|---|---|
+| `DSN1` | Subsystem ID |
+| `DSN.V13R1` | Db2 library high-level qualifier |
+| `YOURHLQ` | Your data set high-level qualifier |
+
+3. Add your site's JOB card values.
+
+## Member naming
+
+`MnnJnn` JCL, `MnnRnn` REXX, `MnnSnn` SQL, `MnnAnn` assembler.
+
+## Disclaimer
+
+Run labs only on test systems. The code has not yet been run on a z/OS system.
