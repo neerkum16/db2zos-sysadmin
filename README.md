@@ -17,7 +17,7 @@ Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
 |---|---|---|
 | 01 | [System Architecture](articles/M01-system-architecture.md) | Draft, labs untested |
 | 02 | [Installation and Migration Planning](articles/M02-install-planning.md) | Draft, labs untested |
-| 03 | Installation and Migration Overview | Not started |
+| 03 | [Installation and Migration Overview](articles/M03-install-overview.md) | Draft, labs untested |
 | 04 | Migration and Modification | Not started |
 | 05 | Connecting to Db2 | Not started |
 | 06 | Security Administration | Not started |
