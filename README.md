@@ -24,7 +24,7 @@ Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
 | 07 | [Logging](articles/M07-logging.md) | Draft, labs untested |
 | 08 | [Data Recovery](articles/M08-data-recovery.md) | Draft, labs untested |
 | 09 | [System Recovery](articles/M09-system-recovery.md) | Draft, labs untested |
-| 10 | Monitoring and Control | Not started |
+| 10 | [Monitoring and Control](articles/M10-monitoring-control.md) | Draft, labs untested |
 | 11 | Problem Determination | Not started |
 | 12 | Performance Overview | Not started |
 
