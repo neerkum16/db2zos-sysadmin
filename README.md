@@ -15,18 +15,18 @@ Target level: Db2 13 for z/OS. Adjust version-specific names for your site.
 
 | # | Module | Status |
 |---|---|---|
-| 01 | [System Architecture](articles/M01-system-architecture.md) | Draft, labs untested |
-| 02 | [Installation and Migration Planning](articles/M02-install-planning.md) | Draft, labs untested |
-| 03 | [Installation and Migration Overview](articles/M03-install-overview.md) | Draft, labs untested |
-| 04 | [Migration and Modification](articles/M04-migration-modification.md) | Draft, labs untested |
-| 05 | [Connecting to Db2](articles/M05-connecting.md) | Draft, labs untested |
-| 06 | [Security Administration](articles/M06-security.md) | Draft, labs untested |
-| 07 | [Logging](articles/M07-logging.md) | Draft, labs untested |
-| 08 | [Data Recovery](articles/M08-data-recovery.md) | Draft, labs untested |
-| 09 | [System Recovery](articles/M09-system-recovery.md) | Draft, labs untested |
-| 10 | [Monitoring and Control](articles/M10-monitoring-control.md) | Draft, labs untested |
-| 11 | [Problem Determination](articles/M11-problem-determination.md) | Draft, labs untested |
-| 12 | [Performance Overview](articles/M12-performance-overview.md) | Draft, labs untested |
+| 01 | [System Architecture](articles/M01-system-architecture.md) | 
+| 02 | [Installation and Migration Planning](articles/M02-install-planning.md) | 
+| 03 | [Installation and Migration Overview](articles/M03-install-overview.md) | 
+| 04 | [Migration and Modification](articles/M04-migration-modification.md) | 
+| 05 | [Connecting to Db2](articles/M05-connecting.md) | 
+| 06 | [Security Administration](articles/M06-security.md) | 
+| 07 | [Logging](articles/M07-logging.md) | 
+| 08 | [Data Recovery](articles/M08-data-recovery.md) | 
+| 09 | [System Recovery](articles/M09-system-recovery.md) | 
+| 10 | [Monitoring and Control](articles/M10-monitoring-control.md) | 
+| 11 | [Problem Determination](articles/M11-problem-determination.md) | 
+| 12 | [Performance Overview](articles/M12-performance-overview.md) | 
 
 ## Prerequisites
 
@@ -51,4 +51,4 @@ Basic z/OS, TSO/ISPF, JCL and SQL. Access to a non-production Db2 subsystem.
 
 ## Disclaimer
 
-Run labs only on test systems. The code has not yet been run on a z/OS system.
+Run labs only on test systems.
